@@ -1,0 +1,59 @@
+/* Navbar.css */
+
+.navbar {
+  background-color: #000; /* Black background */
+  width: 100%;
+  padding: 1.5rem 2rem; /* Add generous padding on the sides */
+  position: fixed; /* Keep navbar at the top of the screen */
+  top: 0;
+  left: 0;
+  z-index: 1000;
+  display: flex; /* Use flexbox for horizontal alignment */
+  justify-content: space-between; /* Space out the brand and links */
+  align-items: center; /* Vertically align items */
+}
+
+.navbar-brand .logo {
+  color: #c78d91; /* A light pink/off-white color for the brand text */
+  font-size: 2.5rem; /* Larger font size for the brand name */
+  font-weight: 500;
+  margin: 0;
+}
+
+.navbar-links {
+  list-style: none; /* Remove bullet points */
+  display: flex;
+  gap: 2rem; /* Space between navigation links */
+  margin: 0;
+  padding: 0;
+}
+
+.nav-item {
+  /* No specific styling needed */
+}
+
+.nav-link {
+  color: #fff; /* White text for the links */
+  text-decoration: none; /* Remove underline */
+  font-size: 1.1rem;
+  font-weight: 400;
+  transition: color 0.3s ease; /* Smooth hover effect */
+}
+
+.nav-link:hover {
+  color: #c78d91; /* Highlight with the brand color on hover */
+}
+
+/* Media query for mobile responsiveness */
+@media (max-width: 768px) {
+  .navbar {
+    flex-direction: column; /* Stack brand and links vertically */
+    padding: 1.5rem 1rem;
+    align-items: flex-start; /* Align everything to the left */
+  }
+
+  .navbar-links {
+    margin-top: 1rem;
+    gap: 1.5rem;
+  }
+}
